@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hany Abdallah Bahnasy – CV</title>
+<style>
+:root{--navy:#10263f;--teal:#1b9c85;--ink:#1d2733;--muted:#5b6876;--line:#dbe3ea;--paper:#fff;--bg:#e9eef3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;padding:28px 12px}
+.cv{max-width:900px;margin:0 auto;background:var(--paper);display:grid;grid-template-columns:270px 1fr;box-shadow:0 8px 30px rgba(16,38,63,.15);border-radius:6px;overflow:hidden}
+aside{background:var(--navy);color:#e8eef5;padding:36px 24px}
+.avatar{width:92px;height:92px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:2rem;font-weight:700;margin-bottom:18px}
+aside h2{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#7fe0cc;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.18)}
+aside ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+aside li{margin-bottom:8px;word-break:break-word}
+aside a{color:inherit;text-decoration:none}
+aside small{display:block;color:#9fb2c6;font-size:.78rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:rgba(255,255,255,.1);padding:2px 10px;border-radius:999px;font-size:.82rem}
+main{padding:36px 36px 30px}
+h1{margin:0;font-size:2.1rem;line-height:1.1;color:var(--navy);letter-spacing:-.01em}
+.title{margin:6px 0 0;color:var(--teal);font-weight:600}
+main h2{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+main h2::after{content:"";flex:1;height:2px;background:var(--line)}
+.profile{margin:20px 0 0;color:var(--muted)}
+.item{margin-bottom:18px;break-inside:avoid}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.row h3{margin:0;font-size:1rem}
+.date{color:var(--teal);font-size:.85rem;font-weight:600;white-space:nowrap}
+.org{color:var(--muted);font-size:.9rem;margin:0}
+.item ul{margin:6px 0 0;padding-left:18px;color:var(--ink)}
+.item li{margin-bottom:3px}
+.proj{border-left:3px solid var(--teal);padding-left:12px;margin-bottom:12px;break-inside:avoid}
+.proj b{display:block}
+.proj span{color:var(--muted);font-size:.93rem}
+@media (max-width:720px){.cv{grid-template-columns:1fr}main{padding:28px 20px}}
+@media print{
+  @page{size:A4;margin:0}
+  body{background:#fff;padding:0;font-size:12.5px}
+  .cv{box-shadow:none;border-radius:0;max-width:none;grid-template-columns:230px 1fr;min-height:297mm}
+  aside,.avatar,.tags span{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="cv">
+  <aside>
+    <div class="avatar" aria-hidden="true">HB</div>
+    <h2>Contact</h2>
+    <ul>
+      <li><small>Email</small><a href="mailto:hbahnnasy@gmail.com">hbahnnasy@gmail.com</a></li>
+      <li><small>Phone</small><a href="tel:+201223966706">01223966706</a></li>
+      <li><small>Location</small>Tanta, Egypt</li>
+      <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/hany-bahnasy-a373112a9">hany-bahnasy</a></li>
+    </ul>
+    <h2>Programming</h2>
+    <div class="tags"><span>C++</span><span>Python</span><span>Java</span></div>
+    <h2>Technologies</h2>
+    <div class="tags"><span>Linux</span><span>VS Code</span><span>MultiSim</span></div>
+    <h2>Interests</h2>
+    <div class="tags"><span>Artificial Intelligence</span><span>Network Engineering</span><span>Cloud Computing</span></div>
+  </aside>
+
+  <main>
+    <h1>Hany Abdallah Bahnasy</h1>
+    <p class="title">Artificial Intelligence Student</p>
+    <p class="profile">Third-year Artificial Intelligence student at Egyptian Russian University, with a passion for AI and network engineering.</p>
+
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><h3>Bachelor of Artificial Intelligence</h3><span class="date">Sep 2023 – Sep 2027</span></div>
+      <p class="org">Egyptian Russian University</p>
+      <ul><li><b>Coursework:</b> Data Structures, Algorithms, Logic Design, Discrete Mathematics, Computer Networks</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Introduction to Cybersecurity</h3></div>
+      <p class="org">Cisco</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Engineering Project Management</h3></div>
+      <p class="org">British University in Egypt</p>
+    </div>
+
+    <h2>Professional Experience</h2>
+    <div class="item">
+      <div class="row"><h3>Sales Executive</h3><span class="date">Aug 2025 – Present</span></div>
+      <p class="org">Shark United Group – Real Estate Investment &amp; Medical Financing</p>
+      <ul>
+        <li>Promoted and sold real estate investment opportunities and medical financing services.</li>
+        <li>Achieved and exceeded monthly sales targets by developing strong client relationships.</li>
+        <li>Provided personalized financial advice to match clients’ needs and investment goals.</li>
+        <li>Coordinated with internal teams to ensure smooth sales processes and customer satisfaction.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Internship</h3><span class="date">Aug 2025 – Sep 2025</span></div>
+      <p class="org">NTI – National Telecommunication Institute</p>
+      <ul>
+        <li>Completed hands-on training in cloud computing fundamentals and deployment models.</li>
+        <li>Gained knowledge of essential cloud services, infrastructure, and applications.</li>
+        <li>Developed professional soft skills including communication, teamwork, and problem-solving.</li>
+      </ul>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="proj"><b>Music Store Management System</b><span>Developed in Java using OOP and a GUI, with data stored in databases.</span></div>
+    <div class="proj"><b>BrainTumorNet</b><span>Created in Python for analyzing brain tumor datasets.</span></div>
+    <div class="proj"><b>Traditional Traffic Control System</b><span>Simulated in MultiSim for traffic control optimization.</span></div>
+  </main>
+</div>
+</body>
+</html>
